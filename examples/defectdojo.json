@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "title": "Example policy finding",
+      "severity": "Medium",
+      "description": "Synthetic example for format testing.\n\nDomain: example.test\n\nCategory: Policy\n\nDomain controller:\n192.0.2.10\n\nADPulse risk score:\n5\n\nDetails:\n{\n  \"affected_objects\": [\n    \"example-object\"\n  ]\n}",
+      "mitigation": "Review the policy.",
+      "references": "[]",
+      "unique_id_from_tool": "adpulse:example.test:Policy:Example policy finding",
+      "active": true,
+      "verified": false
+    }
+  ]
+}

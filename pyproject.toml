@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "adpulse-defectdojo"
+version = "0.1.0"
+description = "Offline ADPulse report converter for DefectDojo"
+requires-python = ">=3.9"
+dependencies = []
+[project.scripts]
+adpulse-dojo = "adpulse_dojo:main"
+[tool.setuptools]
+py-modules = ["adpulse_dojo"]

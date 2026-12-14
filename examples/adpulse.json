@@ -1,0 +1,1 @@
+{"domain":"example.test","dc_ip":"192.0.2.10","scan_time":"2026-01-01","risk_score":5,"risk_level":"MEDIUM","stats":{},"findings":[{"category":"Policy","title":"Example policy finding","severity":"MEDIUM","description":"Synthetic example for format testing.","details":{"affected_objects":["example-object"]},"recommendation":"Review the policy.","risk_score":5,"references":[]}]}
